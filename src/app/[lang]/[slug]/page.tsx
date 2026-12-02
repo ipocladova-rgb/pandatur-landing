@@ -95,9 +95,9 @@ async function PromotionContent({ params }: { params: PageProps<"/[lang]/[slug]"
       {/* Первый экран */}
       <section className="relative overflow-hidden text-white">
         <Photo src={p.hero_image_path} alt={title} seed={p.slug} sizes="100vw" preload className="absolute inset-0" />
-        <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-black/40 to-black/20" />
+        <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/95 via-brand-dark/65 to-brand-dark/10" />
         <div className="relative mx-auto flex w-full max-w-6xl flex-col gap-5 px-4 py-14 sm:py-24">
-          <span className="w-fit rounded-full bg-white/20 px-3 py-1 text-sm font-semibold backdrop-blur">
+          <span className="w-fit text-sm font-semibold uppercase tracking-[0.25em] text-accent">
             {pick(p.destination, locale)}
           </span>
           <h1 className="max-w-3xl text-3xl font-semibold leading-tight [overflow-wrap:anywhere] sm:text-6xl">{title}</h1>
@@ -164,17 +164,21 @@ async function PromotionContent({ params }: { params: PageProps<"/[lang]/[slug]"
 
       {media.length > 0 && (
         <Section title={dict.promo.gallery}>
-          <div className="grid grid-cols-2 gap-3 md:grid-cols-3">
-            {media.map((m, i) => (
-              <Photo
-                key={m.id}
-                src={m.storage_path}
-                alt={pick(m.alt, locale) ?? ""}
-                seed={`${p.slug}-${i}`}
-                sizes={i === 0 ? "(min-width: 768px) 33vw, 100vw" : "(min-width: 768px) 33vw, 50vw"}
-                className={`rounded-2xl ${i === 0 ? "col-span-2 aspect-[16/9] md:col-span-1 md:aspect-square" : "aspect-square"}`}
-              />
-            ))}
+          {/* Чётное число фото — ровная сетка 2×2 / 4 в ряд; иначе первое фото крупное на телефоне. */}
+          <div className={`grid grid-cols-2 gap-3 ${media.length === 2 ? "" : media.length % 2 === 0 ? "md:grid-cols-4" : "md:grid-cols-3"}`}>
+            {media.map((m, i) => {
+              const wide = i === 0 && media.length % 2 === 1;
+              return (
+                <Photo
+                  key={m.id}
+                  src={m.storage_path}
+                  alt={pick(m.alt, locale) ?? ""}
+                  seed={`${p.slug}-${i}`}
+                  sizes={wide ? "(min-width: 768px) 33vw, 100vw" : "(min-width: 768px) 33vw, 50vw"}
+                  className={`rounded-2xl ${wide ? "col-span-2 aspect-[16/9] md:col-span-1 md:aspect-square" : media.length % 2 === 0 ? "aspect-[3/4]" : "aspect-square"}`}
+                />
+              );
+            })}
           </div>
         </Section>
       )}
