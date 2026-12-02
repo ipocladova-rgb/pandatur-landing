@@ -13,7 +13,7 @@ export const demoSettings: SiteSettings = {
   phone: "+37300000000",
   viber_number: "+37300000000",
   whatsapp_number: "+37300000000",
-  telegram_username: "pandatur_demo",
+  telegram_username: "sofatur_demo",
   office_address: {
     ro: "Chișinău, str. Exemplu 1 (adresă demo)",
     ru: "Кишинёв, ул. Пример 1 (демо-адрес)",

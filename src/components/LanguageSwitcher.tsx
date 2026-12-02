@@ -24,8 +24,8 @@ export function LanguageSwitcher({ current, label }: { current: Locale; label: s
           aria-current={l === current ? "true" : undefined}
           className={
             l === current
-              ? "rounded-md bg-brand px-2 py-1 text-white"
-              : "rounded-md px-2 py-1 text-brand-dark hover:bg-brand-soft"
+              ? "rounded-md bg-accent px-2 py-1 text-brand-dark"
+              : "rounded-md px-2 py-1 text-white/80 hover:bg-white/10"
           }
         >
           {l.toUpperCase()}

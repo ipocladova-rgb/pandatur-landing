@@ -1,8 +1,8 @@
 {
   "meta": {
-    "siteName": "Pandatur",
-    "catalogTitle": "Oferte speciale de călătorie — Pandatur",
-    "catalogDescription": "Oferte actuale de vacanță de la agenția de turism Pandatur din Chișinău."
+    "siteName": "Sofa Tur",
+    "catalogTitle": "Oferte speciale de călătorie — Sofa Tur",
+    "catalogDescription": "Oferte actuale de vacanță de la agenția de turism Sofa Tur din Chișinău."
   },
   "nav": {
     "language": "Limba",
@@ -14,7 +14,13 @@
     "lead": "Vacanțe din Chișinău la prețuri speciale. Alegeți destinația — vă găsim hotelul și datele potrivite.",
     "empty": "Momentan nu există oferte active. Scrieți-ne — vă vom găsi o vacanță.",
     "details": "Detalii",
-    "until": "până la {date}"
+    "until": "până la {date}",
+    "slider": "Oferte în prim-plan",
+    "prev": "Slide-ul anterior",
+    "next": "Slide-ul următor",
+    "goTo": "Mergi la slide-ul {n}",
+    "pause": "Pauză",
+    "play": "Redă"
   },
   "price": {
     "from": "de la",
@@ -33,7 +39,7 @@
     "gallery": "Fotografii",
     "hotels": "Hoteluri",
     "conditions": "Condițiile ofertei",
-    "whyUs": "De ce Pandatur",
+    "whyUs": "De ce Sofa Tur",
     "years": "{n} ani pe piață",
     "license": "Licența nr. {number}",
     "reviews": "Recenziile turiștilor",
@@ -59,7 +65,7 @@
     "hours": "Program",
     "phone": "Telefon",
     "openMap": "Deschide pe hartă",
-    "mapTitle": "Oficiul Pandatur pe hartă"
+    "mapTitle": "Oficiul Sofa Tur pe hartă"
   },
   "notFound": {
     "heading": "Pagina nu a fost găsită",

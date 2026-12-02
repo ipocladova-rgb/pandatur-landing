@@ -59,7 +59,7 @@ export async function SiteFooter() {
       </div>
       <div className="border-t border-white/10">
         <p className="mx-auto w-full max-w-6xl px-4 py-4 text-xs text-white/60">
-          © Pandatur · {dict.footer.demo}
+          © Sofa Tur · {dict.footer.demo}
         </p>
       </div>
     </footer>

@@ -1,8 +1,8 @@
 {
   "meta": {
-    "siteName": "Pandatur",
-    "catalogTitle": "Акции на туры — Pandatur",
-    "catalogDescription": "Актуальные туристические акции от турагентства Pandatur в Кишинёве."
+    "siteName": "Sofa Tur",
+    "catalogTitle": "Акции на туры — Sofa Tur",
+    "catalogDescription": "Актуальные туристические акции от турагентства Sofa Tur в Кишинёве."
   },
   "nav": {
     "language": "Язык",
@@ -14,7 +14,13 @@
     "lead": "Туры из Кишинёва по специальным ценам. Выберите направление — подберём отель и даты под вас.",
     "empty": "Сейчас нет активных акций. Напишите нам — подберём отдых.",
     "details": "Подробнее",
-    "until": "до {date}"
+    "until": "до {date}",
+    "slider": "Избранные акции",
+    "prev": "Предыдущий слайд",
+    "next": "Следующий слайд",
+    "goTo": "Перейти к слайду {n}",
+    "pause": "Пауза",
+    "play": "Воспроизвести"
   },
   "price": {
     "from": "от",
@@ -33,7 +39,7 @@
     "gallery": "Фото",
     "hotels": "Отели",
     "conditions": "Условия акции",
-    "whyUs": "Почему Pandatur",
+    "whyUs": "Почему Sofa Tur",
     "years": "{n} лет на рынке",
     "license": "Лицензия № {number}",
     "reviews": "Отзывы туристов",
@@ -59,7 +65,7 @@
     "hours": "Часы работы",
     "phone": "Телефон",
     "openMap": "Открыть на карте",
-    "mapTitle": "Офис Pandatur на карте"
+    "mapTitle": "Офис Sofa Tur на карте"
   },
   "notFound": {
     "heading": "Страница не найдена",
