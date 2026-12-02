@@ -5,7 +5,7 @@ insert into site_settings (
   id, phone, viber_number, whatsapp_number, telegram_username,
   office_address, office_lat, office_lng, working_hours, why_us, years_on_market, license_number, company_legal
 ) values (
-  true, '+37300000000', '+37300000000', '+37300000000', 'pandatur_demo',
+  true, '+37300000000', '+37300000000', '+37300000000', 'sofatur_demo',
   '{"ro": "Chișinău, str. Exemplu 1 (adresă demo)", "ru": "Кишинёв, ул. Пример 1 (демо-адрес)", "en": "Chisinau, 1 Example St (demo address)"}',
   47.0105, 28.8638,
   '{"ro": "Lu–Vi 9:00–19:00, Sâ 10:00–15:00", "ru": "Пн–Пт 9:00–19:00, Сб 10:00–15:00", "en": "Mon–Fri 9:00–19:00, Sat 10:00–15:00"}',

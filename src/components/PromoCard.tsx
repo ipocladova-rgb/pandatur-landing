@@ -30,7 +30,7 @@ export function PromoCard({ promotion, locale, dict }: { promotion: Promotion; l
         className="aspect-[16/10]"
       />
       <div className="flex flex-1 flex-col gap-2 p-5">
-        <h3 className="text-lg font-bold leading-snug group-hover:text-brand">{title}</h3>
+        <h3 className="text-xl font-semibold leading-snug text-brand-dark group-hover:text-accent-dark">{title}</h3>
         <p className="text-sm text-neutral-600">{pick(promotion.subtitle, locale)}</p>
         <div className="mt-auto flex items-end justify-between gap-2 pt-3">
           <span className="text-sm text-neutral-800">
@@ -42,7 +42,7 @@ export function PromoCard({ promotion, locale, dict }: { promotion: Promotion; l
             </span>
           )}
         </div>
-        <span className="mt-2 text-sm font-semibold text-accent">{dict.catalog.details} →</span>
+        <span className="mt-2 text-sm font-semibold text-accent-dark">{dict.catalog.details} →</span>
       </div>
     </Link>
   );

@@ -35,7 +35,7 @@ export async function generateMetadata({ params }: PageProps<"/[lang]/[slug]">):
 function Section({ title, children, id }: { title: string; children: React.ReactNode; id?: string }) {
   return (
     <section id={id} className="mx-auto w-full max-w-6xl scroll-mt-20 px-4 py-10">
-      <h2 className="mb-6 text-2xl font-bold sm:text-3xl">{title}</h2>
+      <h2 className="mb-6 text-3xl font-semibold text-brand-dark sm:text-4xl">{title}</h2>
       {children}
     </section>
   );
@@ -84,10 +84,10 @@ async function PromotionContent({ params }: { params: PageProps<"/[lang]/[slug]"
   return (
     <main className="flex-1">
       {ended && (
-        <div role="status" className="bg-accent text-white">
+        <div role="status" className="bg-accent text-brand-dark">
           <div className="mx-auto w-full max-w-6xl px-4 py-4">
             <p className="text-lg font-bold">{dict.promo.endedTitle}</p>
-            <p className="text-white/90">{dict.promo.endedText}</p>
+            <p className="text-brand-dark/80">{dict.promo.endedText}</p>
           </div>
         </div>
       )}
@@ -100,7 +100,7 @@ async function PromotionContent({ params }: { params: PageProps<"/[lang]/[slug]"
           <span className="w-fit rounded-full bg-white/20 px-3 py-1 text-sm font-semibold backdrop-blur">
             {pick(p.destination, locale)}
           </span>
-          <h1 className="max-w-3xl text-3xl font-extrabold leading-tight sm:text-5xl">{title}</h1>
+          <h1 className="max-w-3xl text-3xl font-semibold leading-tight [overflow-wrap:anywhere] sm:text-6xl">{title}</h1>
           <p className="max-w-2xl text-lg text-white/90">{pick(p.subtitle, locale)}</p>
           <p className="text-xl">
             <PriceText promotion={p} locale={locale} dict={dict} />
@@ -125,7 +125,7 @@ async function PromotionContent({ params }: { params: PageProps<"/[lang]/[slug]"
           <div className="flex flex-wrap items-center gap-3 pt-2">
             <a
               href="#lead"
-              className="inline-flex min-h-12 items-center rounded-full bg-accent px-7 text-base font-bold text-white shadow-lg hover:bg-accent-dark"
+              className="inline-flex min-h-12 items-center rounded-full bg-accent px-7 text-base font-bold text-brand-dark shadow-lg hover:bg-accent-light"
             >
               {dict.promo.cta}
             </a>
@@ -150,7 +150,7 @@ async function PromotionContent({ params }: { params: PageProps<"/[lang]/[slug]"
             <ul className="grid gap-3">
               {includes.map((item) => (
                 <li key={item} className="flex items-start gap-3 rounded-xl bg-white p-4 shadow-sm ring-1 ring-black/5">
-                  <span aria-hidden className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-brand text-sm text-white">
+                  <span aria-hidden className="mt-0.5 grid size-6 shrink-0 place-items-center rounded-full bg-brand text-sm text-accent">
                     ✓
                   </span>
                   <span className="font-medium">{item}</span>
@@ -189,7 +189,7 @@ async function PromotionContent({ params }: { params: PageProps<"/[lang]/[slug]"
                   <h3 className="text-lg font-bold">
                     {h.name}
                     {h.stars && (
-                      <span className="ml-2 text-accent" aria-label={`${h.stars}★`}>
+                      <span className="ml-2 text-accent-dark" aria-label={`${h.stars}★`}>
                         {"★".repeat(h.stars)}
                       </span>
                     )}
@@ -234,7 +234,7 @@ async function PromotionContent({ params }: { params: PageProps<"/[lang]/[slug]"
           <div className="grid gap-4 md:grid-cols-3">
             {reviews.map((r) => (
               <figure key={r.id} className="rounded-2xl bg-white p-5 shadow-sm ring-1 ring-black/5">
-                {r.rating && <div className="text-accent" aria-label={`${r.rating}/5`}>{"★".repeat(r.rating)}</div>}
+                {r.rating && <div className="text-accent-dark" aria-label={`${r.rating}/5`}>{"★".repeat(r.rating)}</div>}
                 <blockquote className="mt-2 text-neutral-700">{r.text}</blockquote>
                 <figcaption className="mt-4 text-sm font-semibold">
                   {r.author_name}
@@ -253,7 +253,7 @@ async function PromotionContent({ params }: { params: PageProps<"/[lang]/[slug]"
               <details key={f.id} className="group p-5">
                 <summary className="flex cursor-pointer list-none items-center justify-between gap-4 font-semibold">
                   {pick(f.question, locale)}
-                  <span aria-hidden className="text-brand transition group-open:rotate-45">+</span>
+                  <span aria-hidden className="text-accent-dark transition group-open:rotate-45">+</span>
                 </summary>
                 <p className="mt-3 text-neutral-700">{pick(f.answer, locale)}</p>
               </details>

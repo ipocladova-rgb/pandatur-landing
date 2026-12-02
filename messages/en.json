@@ -1,8 +1,8 @@
 {
   "meta": {
-    "siteName": "Pandatur",
-    "catalogTitle": "Travel deals — Pandatur",
-    "catalogDescription": "Current holiday deals from Pandatur travel agency in Chisinau."
+    "siteName": "Sofa Tur",
+    "catalogTitle": "Travel deals — Sofa Tur",
+    "catalogDescription": "Current holiday deals from Sofa Tur travel agency in Chisinau."
   },
   "nav": {
     "language": "Language",
@@ -14,7 +14,13 @@
     "lead": "Holidays from Chisinau at special prices. Pick a destination — we will find the right hotel and dates for you.",
     "empty": "There are no active deals right now. Message us — we will find you a holiday.",
     "details": "Details",
-    "until": "until {date}"
+    "until": "until {date}",
+    "slider": "Featured deals",
+    "prev": "Previous slide",
+    "next": "Next slide",
+    "goTo": "Go to slide {n}",
+    "pause": "Pause",
+    "play": "Play"
   },
   "price": {
     "from": "from",
@@ -33,7 +39,7 @@
     "gallery": "Photos",
     "hotels": "Hotels",
     "conditions": "Offer terms",
-    "whyUs": "Why Pandatur",
+    "whyUs": "Why Sofa Tur",
     "years": "{n} years on the market",
     "license": "Licence No. {number}",
     "reviews": "Traveller reviews",
@@ -59,7 +65,7 @@
     "hours": "Opening hours",
     "phone": "Phone",
     "openMap": "Open in maps",
-    "mapTitle": "Pandatur office on the map"
+    "mapTitle": "Sofa Tur office on the map"
   },
   "notFound": {
     "heading": "Page not found",
