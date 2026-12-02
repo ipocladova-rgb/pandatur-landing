@@ -19,15 +19,15 @@ insert into promotions (
   slug, status, destination, title, subtitle, description, includes, conditions,
   price_from, currency, starts_at, ends_at, show_timer, seo_title, seo_description, sort_order
 ) values (
-  'demo-turcia-2027', 'published',
-  '{"ro": "Turcia", "ru": "Турция", "en": "Turkey"}',
-  '{"ro": "DEMO: Turcia, rezervare timpurie 2027", "ru": "ДЕМО: Турция, раннее бронирование 2027", "en": "DEMO: Turkey, early booking 2027"}',
+  'demo-maldive', 'published',
+  '{"ro": "Maldive", "ru": "Мальдивы", "en": "Maldives"}',
+  '{"ro": "DEMO: Maldive, vile pe apă", "ru": "ДЕМО: Мальдивы, виллы над водой", "en": "DEMO: Maldives, overwater villas"}',
   '{"ro": "Ofertă demonstrativă", "ru": "Демонстрационная акция", "en": "Demo offer"}',
   '{"ro": "Text demonstrativ. Va fi înlocuit de client.", "ru": "Демо-текст. Клиент заменит его в админке.", "en": "Demo text. The client will replace it."}',
   '{"ro": ["Zbor", "Transfer", "Hotel all inclusive"], "ru": ["Перелёт", "Трансфер", "Отель всё включено"], "en": ["Flight", "Transfer", "All-inclusive hotel"]}',
   '{"ro": "Condiții demo.", "ru": "Демо-условия.", "en": "Demo conditions."}',
   0, 'EUR', now(), now() + interval '60 days', true,
-  '{"ro": "DEMO Turcia 2027", "ru": "ДЕМО Турция 2027", "en": "DEMO Turkey 2027"}',
+  '{"ro": "DEMO Maldive", "ru": "ДЕМО Мальдивы", "en": "DEMO Maldives"}',
   '{"ro": "Ofertă demo", "ru": "Демо-акция", "en": "Demo offer"}',
   0
 ) on conflict (slug) do nothing;
