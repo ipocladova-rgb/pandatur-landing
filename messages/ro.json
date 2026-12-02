@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "siteName": "Pandatur",
+    "catalogTitle": "Oferte speciale de călătorie — Pandatur",
+    "catalogDescription": "Oferte actuale de vacanță de la agenția de turism Pandatur din Chișinău."
+  },
+  "nav": {
+    "language": "Limba",
+    "catalog": "Toate ofertele",
+    "contact": "Contactează-ne"
+  },
+  "catalog": {
+    "heading": "Oferte actuale",
+    "lead": "Vacanțe din Chișinău la prețuri speciale. Alegeți destinația — vă găsim hotelul și datele potrivite.",
+    "empty": "Momentan nu există oferte active. Scrieți-ne — vă vom găsi o vacanță.",
+    "details": "Detalii",
+    "until": "până la {date}"
+  },
+  "price": {
+    "from": "de la",
+    "onRequest": "Preț la cerere"
+  },
+  "promo": {
+    "cta": "Lasă o cerere",
+    "until": "Ofertă valabilă până la {date}",
+    "noEnd": "Ofertă fără termen",
+    "timerTitle": "Până la sfârșitul ofertei",
+    "days": "zile",
+    "hours": "ore",
+    "minutes": "min",
+    "seconds": "sec",
+    "includes": "Ce este inclus",
+    "gallery": "Fotografii",
+    "hotels": "Hoteluri",
+    "conditions": "Condițiile ofertei",
+    "whyUs": "De ce Pandatur",
+    "years": "{n} ani pe piață",
+    "license": "Licența nr. {number}",
+    "reviews": "Recenziile turiștilor",
+    "faq": "Întrebări frecvente",
+    "endedTitle": "Oferta s-a încheiat",
+    "endedText": "Termenul acestei oferte a expirat. Vedeți ofertele actuale sau scrieți-ne — vă găsim o vacanță asemănătoare.",
+    "otherDeals": "Oferte actuale",
+    "prefill": "Bună ziua! Mă interesează oferta: {title}"
+  },
+  "lead": {
+    "heading": "Lasă o cerere",
+    "text": "Scrieți-ne sau sunați — managerul vă găsește vacanța și răspunde în orele de lucru."
+  },
+  "messengers": {
+    "viber": "Viber",
+    "whatsapp": "WhatsApp",
+    "telegram": "Telegram",
+    "call": "Sună"
+  },
+  "contacts": {
+    "heading": "Contacte",
+    "address": "Oficiu",
+    "hours": "Program",
+    "phone": "Telefon",
+    "openMap": "Deschide pe hartă",
+    "mapTitle": "Oficiul Pandatur pe hartă"
+  },
+  "notFound": {
+    "heading": "Pagina nu a fost găsită",
+    "back": "Vezi ofertele actuale"
+  },
+  "footer": {
+    "privacy": "Politica de confidențialitate",
+    "cookies": "Politica cookie",
+    "demo": "Versiune demo: textele, prețurile și contactele sunt provizorii."
+  }
+}

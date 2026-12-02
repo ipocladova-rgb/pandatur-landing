@@ -1,0 +1,73 @@
+{
+  "meta": {
+    "siteName": "Pandatur",
+    "catalogTitle": "Travel deals — Pandatur",
+    "catalogDescription": "Current holiday deals from Pandatur travel agency in Chisinau."
+  },
+  "nav": {
+    "language": "Language",
+    "catalog": "All deals",
+    "contact": "Contact us"
+  },
+  "catalog": {
+    "heading": "Current deals",
+    "lead": "Holidays from Chisinau at special prices. Pick a destination — we will find the right hotel and dates for you.",
+    "empty": "There are no active deals right now. Message us — we will find you a holiday.",
+    "details": "Details",
+    "until": "until {date}"
+  },
+  "price": {
+    "from": "from",
+    "onRequest": "Price on request"
+  },
+  "promo": {
+    "cta": "Send a request",
+    "until": "Offer valid until {date}",
+    "noEnd": "Open-ended offer",
+    "timerTitle": "Offer ends in",
+    "days": "d",
+    "hours": "h",
+    "minutes": "min",
+    "seconds": "sec",
+    "includes": "What's included",
+    "gallery": "Photos",
+    "hotels": "Hotels",
+    "conditions": "Offer terms",
+    "whyUs": "Why Pandatur",
+    "years": "{n} years on the market",
+    "license": "Licence No. {number}",
+    "reviews": "Traveller reviews",
+    "faq": "FAQ",
+    "endedTitle": "This offer has ended",
+    "endedText": "This offer has expired. See current deals or message us — we will find you a similar trip.",
+    "otherDeals": "Current deals",
+    "prefill": "Hello! I'm interested in the offer: {title}"
+  },
+  "lead": {
+    "heading": "Send a request",
+    "text": "Message or call us — a manager will find your trip and reply during working hours."
+  },
+  "messengers": {
+    "viber": "Viber",
+    "whatsapp": "WhatsApp",
+    "telegram": "Telegram",
+    "call": "Call"
+  },
+  "contacts": {
+    "heading": "Contacts",
+    "address": "Office",
+    "hours": "Opening hours",
+    "phone": "Phone",
+    "openMap": "Open in maps",
+    "mapTitle": "Pandatur office on the map"
+  },
+  "notFound": {
+    "heading": "Page not found",
+    "back": "See current deals"
+  },
+  "footer": {
+    "privacy": "Privacy policy",
+    "cookies": "Cookie policy",
+    "demo": "Demo version: texts, prices and contacts are placeholders."
+  }
+}
